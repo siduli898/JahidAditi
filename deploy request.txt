@@ -1,0 +1,63 @@
+Please deploy my app’s backend to my own VPS, verify it, then build the Parent and Child Android APKs.
+
+Repository: https://github.com/siduli898/JahidAditi
+Branch: main
+VPS: Ubuntu 24.04
+Hostname: ivps72.allserverdns.com
+IPv4: 141.229.76.79
+Backend setup script: vps-server/deploy/setup-ubuntu.sh
+
+I authorize you to work on this VPS and repository only. Connect using SSH access I configure locally for you. Never ask me to paste a password, private key, API token, or secret into chat, a file in the repo, or a command that logs it. Do not reuse any key or password I previously shared; those credentials were exposed and should be considered revoked.
+
+Work carefully, one stage at a time:
+1. Confirm SSH reaches 141.229.76.79 and verify the OS is Ubuntu 24.04. Check DNS for ivps72.allserverdns.com and confirm it points to 141.229.76.79.
+2. Before installing anything, inspect the VPS for existing websites, Nginx configuration, services, firewall rules, and data. The setup script changes UFW and Nginx and removes the default Nginx site. If the server is not fresh or has anything that could be disrupted, stop and explain what you found; do not overwrite or delete it.
+3. Download the public main branch from GitHub to the VPS. Confirm vps-server/deploy/setup-ubuntu.sh exists. Review the script before running it. Run it only if the VPS is safe to configure, and use my email address for the Let's Encrypt certificate (ask me if you need it).
+4. Verify nirapod-api, nginx, and coturn are running, then check https://ivps72.allserverdns.com/health. Do not claim deployment succeeded unless this check succeeds. If a step fails, stop and show me the exact non-secret error before trying a potentially disruptive fix.
+5. Verify the Parent and Child apps use https://ivps72.allserverdns.com as their default server URL. Make only necessary changes.
+6. Build both debug APKs using the repository’s GitHub Actions workflow if available, or the project’s Gradle build. Confirm both APK files exist and provide me download links. Do not include server secrets in either APK.
+
+Explain each step in simple terms. Ask before any destructive action. Never commit or publish credentials.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SERVER DETAILS
+
+Server Hostname: ivps72.allserverdns.com
+
+Main IP Address: 141.229.76.79
+
+Linux OS Default User : root
+Windows /RDP Default User : Administrator
+
+Password: badhan
+
+
+Linux OS SSH Port: 22
+
+
+Additional IP Addresses:
+2001:0df7:ed40:0106:0000:0000:0000:0001
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+VPS CONTROL PANEL
+
+You can manage your VPS (reboot, reinstall OS, console access, bandwidth usage, etc.) from the Virtualizor control panel.
+
+Control Panel URL:
+https://ivps72.allserverdns.com:4083
+
+Username: siduli898@gmail.com
+Password: badh@n25
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1-CLICK APPS
+(only if you selected an app such as n8n, 9router, Hermes, OmniRoute or OpenClaw)
+
+• Open http://141.229.76.79 in your browser (the app is ready 1-2 minutes after the first boot).
+• Your app login password / token is shown on the welcome screen when you connect to the server over SSH as root.
+• Hermes AI Agent: username admin · change password: hermes-passwd
+• OpenClaw AI Agent: after signing in, run openclaw-approve once to allow your browser · new token: openclaw-token --rotate
+• Your own domain + free SSL: run setup-domain
