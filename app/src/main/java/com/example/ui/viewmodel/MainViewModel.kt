@@ -42,7 +42,7 @@ import kotlinx.coroutines.launch
 import org.webrtc.SurfaceViewRenderer
 import java.util.UUID
 
-const val DEFAULT_VPS_URL = "https://ivps72.allserverdns.com"
+const val DEFAULT_VPS_URL = "https://141.229.76.79.nip.io"
 
 data class AuthFormState(
     val vpsUrl: String = DEFAULT_VPS_URL,
